@@ -1,0 +1,15 @@
+langchain
+langgraph
+langchain-core
+langchain-community
+
+google-generativeai
+langchain-google-genai
+
+streamlit
+
+python-dotenv
+pydantic
+
+tqdm
+requests
